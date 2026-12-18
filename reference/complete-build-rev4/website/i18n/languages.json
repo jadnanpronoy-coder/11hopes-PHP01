@@ -1,0 +1,76 @@
+{
+  "en": {
+    "label": "English",
+    "dir": "ltr",
+    "messages": {
+      "home": "Home",
+      "solutions": "Solutions",
+      "about": "About us",
+      "contact": "Contact",
+      "login": "Sign in",
+      "register": "Create account",
+      "send": "Send enquiry",
+      "email": "Email address",
+      "password": "Password",
+      "name": "Full name",
+      "language": "Language"
+    }
+  },
+  "bn": {
+    "label": "বাংলা",
+    "dir": "ltr",
+    "messages": {
+      "home": "হোম",
+      "solutions": "সার্ভিসসমূহ",
+      "about": "আমাদের সম্পর্কে",
+      "contact": "যোগাযোগ",
+      "login": "লগইন",
+      "register": "অ্যাকাউন্ট তৈরি করুন",
+      "send": "অনুসন্ধান পাঠান",
+      "email": "ইমেইল ঠিকানা",
+      "password": "পাসওয়ার্ড",
+      "name": "পূর্ণ নাম",
+      "language": "ভাষা"
+    }
+  },
+  "ar": {
+    "label": "العربية",
+    "dir": "rtl",
+    "messages": {}
+  },
+  "hi": {
+    "label": "हिन्दी",
+    "dir": "ltr",
+    "messages": {}
+  },
+  "zh-CN": {
+    "label": "中文",
+    "dir": "ltr",
+    "messages": {}
+  },
+  "de": {
+    "label": "Deutsch",
+    "dir": "ltr",
+    "messages": {}
+  },
+  "es": {
+    "label": "Español",
+    "dir": "ltr",
+    "messages": {}
+  },
+  "ur": {
+    "label": "اردو",
+    "dir": "rtl",
+    "messages": {}
+  },
+  "ja": {
+    "label": "日本語",
+    "dir": "ltr",
+    "messages": {}
+  },
+  "pt-PT": {
+    "label": "Português",
+    "dir": "ltr",
+    "messages": {}
+  }
+}

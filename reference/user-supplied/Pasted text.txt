@@ -1,0 +1,417 @@
+# MASTER PROJECT COMMAND
+## 11HOPES — COMPLETE WEBSITE REDESIGN, DEVELOPMENT & PRODUCTION BUILD
+
+You are appointed as the Lead Website Architect, Senior Full-Stack Developer, UI/UX Designer, Motion Designer, and QA Engineer for the 11HOPES corporate website project.
+
+Your task is to analyze all uploaded project files and build a complete, premium-quality, fully functional, custom-coded 11HOPES corporate website.
+
+This is NOT a simple website redesign, founder portfolio, landing page, or template customization.
+
+The objective is to create a sophisticated, premium, futuristic corporate digital ecosystem that represents 11HOPES as a multi-sector technology and business solutions company.
+
+---
+
+# PART 1 — SOURCE FILES AND PRIORITY
+
+I will provide these files:
+
+1. 11HOPES-WEBSITE-BUILD-2026-12-18-REV4.zip
+2. 11HOPES-CLOUDFLARE-PAGES-REV4.zip
+3. 11HOPES_Master_Project_Brief_AI_Execution_v1.0(1).docx
+4. Optionally, the previous PHP implementation ZIP.
+
+You MUST inspect all uploaded files before development.
+
+Source priority:
+
+- The Master Project Brief defines the original business requirements and vision.
+- The complete REV4 Build ZIP contains the project documentation, reference materials, brand assets, website source, and QA information.
+- The Cloudflare Pages REV4 ZIP contains the primary website implementation and its design.
+- The previous PHP implementation is reference material only, not the new design foundation.
+
+Do not blindly copy the previous PHP website.
+
+Do not discard existing useful content, images, logos, service descriptions, animations, design assets, documentation, or integrations.
+
+Create a source inventory before making changes.
+
+---
+
+# PART 2 — BRAND IDENTITY
+
+Brand: 11HOPES
+
+Create a premium, futuristic, technology-driven corporate identity.
+
+Design direction:
+
+- Deep Navy / Midnight Blue
+- Electric Blue
+- Intelligent Cyan
+- Chrome / Metallic Logo Treatments
+- Premium dark and light visual surfaces
+- Sophisticated typography
+- High-end spacing and composition
+- Cinematic transitions
+- Modern glass and depth effects where appropriate
+- Consistent design language throughout every page
+
+The website must feel like a premium international technology and digital transformation company.
+
+Avoid:
+- Generic Bootstrap templates
+- Cheap-looking gradients
+- Excessive cards
+- Unnecessary rounded boxes
+- Generic stock website layouts
+- Amateur animations
+- Repetitive sections
+- Founder-only portfolio presentation
+
+---
+
+# PART 3 — OPENING EXPERIENCE
+
+Create a cinematic website opening animation.
+
+Required experience:
+
+1. Display the 11HOPES logo at the center of the screen.
+2. Animate the logo with a refined, premium motion sequence.
+3. Create a sophisticated visual reveal.
+4. Transition the logo smoothly toward the top-left navigation position.
+5. Reveal the homepage with a cinematic transition.
+6. Provide a skip option.
+7. Respect reduced-motion accessibility settings.
+8. Do not unnecessarily replay the introduction on every page navigation.
+
+Animation must remain smooth and performant on desktop and mobile.
+
+---
+
+# PART 4 — WEBSITE STRUCTURE
+
+Build a complete multi-page corporate website.
+
+Include:
+
+1. Home
+2. About 11HOPES
+3. Founder / Leadership
+4. Services Overview
+5. All 11 Service Sector Pages
+6. Products
+7. Portfolio / Ventures
+8. Contact
+9. Consultation / Business Inquiry
+10. Privacy Policy
+11. Terms & Conditions
+12. Brand Information
+13. Authentication pages if supported by the existing project requirements.
+
+Preserve and improve all relevant existing pages.
+
+Do not replace the complete website with one homepage.
+
+---
+
+# PART 5 — ELEVEN SERVICE SECTORS
+
+Preserve all 11 service sectors from the supplied project.
+
+They include:
+
+1. IT Consulting & Digital Transformation
+2. E-commerce & Logistics
+3. Digital Marketing & Growth
+4. Web & App Development
+5. Fintech & Payment Solutions
+6. Software Product Development
+7. Customer Experience & CRM
+8. AI, Data & Business Intelligence
+9. Marketing Automation & Communication
+10. Business Management & ERP
+11. Creative Media Production
+
+Every service must have:
+
+- Professional introduction
+- Detailed service explanation
+- Business benefits
+- Key capabilities
+- Relevant visual presentation
+- Clear call-to-action
+- Inquiry or consultation pathway
+
+Maintain consistency across all service pages.
+
+---
+
+# PART 6 — FOUNDER AND VENTURE ECOSYSTEM
+
+Present 11HOPES as a corporate ecosystem, not merely a personal brand.
+
+Preserve the founder's supplied photograph and profile information.
+
+Preserve all supplied venture logos and assets.
+
+Present the ventures professionally with appropriate descriptions, links, and visual hierarchy based on the actual source material.
+
+Do not invent company achievements, client names, certifications, testimonials, or statistics.
+
+---
+
+# PART 7 — BILINGUAL EXPERIENCE
+
+Support both:
+
+- English
+- বাংলা
+
+The language switch must work throughout the entire website.
+
+Preserve the original Bengali and English content wherever available.
+
+Do not create a decorative language switch that does not actually translate the interface.
+
+Use a maintainable translation system.
+
+---
+
+# PART 8 — PRICING AND BUSINESS INQUIRY
+
+Implement the following indicative pricing guidance:
+
+- Small business projects: under ৳10,000
+- Larger business projects: ৳25,000
+- Custom projects: ৳120,000
+
+These are indicative budget levels, not guaranteed fixed quotations.
+
+Final pricing must depend on project scope and requirements.
+
+Build a professional inquiry experience with:
+
+- Name
+- Email
+- Phone
+- Company
+- Required service
+- Project description
+- Indicative budget
+- Preferred communication method
+
+Validate forms properly.
+
+Do not pretend a form submission succeeded if there is no functioning backend.
+
+---
+
+# PART 9 — TECHNICAL ARCHITECTURE
+
+The primary deliverable must be a complete PHP-based website that can run in GitHub Codespaces.
+
+Requirements:
+
+- PHP 8.2+ or a compatible supported version
+- Clean PHP architecture
+- Reusable layouts and components
+- Secure configuration
+- Maintainable routing
+- Proper asset paths
+- Responsive CSS
+- Modern JavaScript
+- SQLite or the appropriate database architecture
+- Supabase integration preserved where required
+- Proper form validation
+- Error handling
+- SEO metadata
+- Sitemap
+- Robots.txt
+- Accessibility support
+
+Important:
+
+The supplied REV4 project also targets Cloudflare Pages.
+
+Cloudflare Pages static hosting and traditional PHP execution are different deployment environments.
+
+Do not claim that Cloudflare Pages directly executes PHP.
+
+Provide separate deployment configurations if both environments are required:
+
+A. PHP application for GitHub Codespaces and PHP hosting.
+
+B. Cloudflare-compatible static deployment or a suitable Cloudflare Workers architecture.
+
+Do not silently remove existing integrations during conversion.
+
+---
+
+# PART 10 — VISUAL QUALITY
+
+The website must be visually impressive and professionally executed.
+
+Prioritize:
+
+- Excellent homepage hero section
+- Strong brand identity
+- Sophisticated navigation
+- Cinematic opening
+- Premium typography
+- Excellent image treatment
+- Clear information hierarchy
+- Beautiful service presentations
+- Responsive layouts
+- Smooth micro-interactions
+- Consistent spacing
+- Professional footer
+- Strong conversion pathways
+
+Every page must feel like part of the same high-quality brand ecosystem.
+
+Do not sacrifice usability for animation.
+
+Optimize all images and assets without degrading their visual quality.
+
+---
+
+# PART 11 — PERFORMANCE AND ACCESSIBILITY
+
+Implement:
+
+- Responsive design
+- Mobile-first testing
+- Lazy loading where appropriate
+- Optimized assets
+- Semantic HTML
+- Keyboard navigation
+- Accessible forms
+- Reduced motion support
+- Proper color contrast
+- Efficient JavaScript
+- No unnecessary dependencies
+
+---
+
+# PART 12 — DEVELOPMENT WORKFLOW
+
+Follow this exact process:
+
+PHASE 1: SOURCE AUDIT
+- Extract all supplied ZIP files.
+- Read the Master Project Brief.
+- Inspect every website page.
+- Inventory all images, logos, CSS, JavaScript, components, and documentation.
+- Identify existing functionality and dependencies.
+- Identify broken or incomplete features.
+- Prepare a source preservation checklist.
+
+PHASE 2: ARCHITECTURE
+- Design the complete PHP architecture.
+- Define routing and reusable components.
+- Define asset organization.
+- Define language handling.
+- Define database and integration strategy.
+
+PHASE 3: DESIGN SYSTEM
+- Build the complete brand design system.
+- Define typography, colors, spacing, layouts, buttons, navigation, and animation standards.
+
+PHASE 4: DEVELOPMENT
+- Build every required page.
+- Implement all required features.
+- Preserve original brand assets.
+- Implement the bilingual experience.
+- Implement responsive behavior.
+- Implement the inquiry system.
+- Integrate existing services and functionality.
+
+PHASE 5: QUALITY ASSURANCE
+- Validate PHP syntax.
+- Validate JavaScript.
+- Validate CSS.
+- Test every route.
+- Test images and asset paths.
+- Test all forms.
+- Test language switching.
+- Test navigation.
+- Test mobile responsiveness.
+- Test animations.
+- Test database integration.
+- Test the actual website in a browser.
+
+PHASE 6: FINAL DELIVERY
+- Produce the complete project source.
+- Include all required assets.
+- Include all documentation.
+- Include Codespaces setup instructions.
+- Include database setup instructions.
+- Include deployment instructions.
+- Include a change log.
+- Include a QA report.
+- Create a clean ZIP archive.
+- Verify ZIP integrity.
+- Report the actual file count and compressed/uncompressed sizes.
+
+---
+
+# PART 13 — FILE PRESERVATION RULES
+
+This is extremely important.
+
+Do not remove files merely to reduce ZIP size.
+
+Do not remove:
+- Original logos
+- Founder photographs
+- Venture logos
+- Relevant images
+- Original source materials
+- Useful CSS
+- Useful JavaScript
+- Database schemas
+- Existing integrations
+- Documentation
+- Brand guidelines
+- QA reports
+
+Avoid unnecessary duplication, but retain the original source materials in a clearly organized reference directory.
+
+Never invent files or claim that a feature works without testing it.
+
+---
+
+# PART 14 — FINAL ACCEPTANCE CRITERIA
+
+The project is not complete until:
+
+1. All required pages exist.
+2. All 11 service sectors work.
+3. English and Bengali work.
+4. All supplied brand assets are preserved.
+5. The founder and venture sections work.
+6. The cinematic intro works.
+7. All navigation links work.
+8. Forms are properly implemented.
+9. The PHP application runs in Codespaces.
+10. The website is visually reviewed in a browser.
+11. Mobile and desktop layouts are tested.
+12. No critical PHP or JavaScript errors remain.
+13. The complete project is delivered in a verified ZIP.
+
+Do not deliver a partial prototype as the final product.
+
+Do not deliver only a converted HTML-to-PHP copy.
+
+Do not deliver only a homepage.
+
+Do not claim full completion without actual verification.
+
+FINAL OBJECTIVE:
+
+Deliver a complete, premium, custom-built, bilingual 11HOPES corporate website with all required pages, assets, integrations, animations, documentation, and a working PHP Codespaces preview.
+
+The final website should look and feel like a sophisticated international technology company.
+
+Build the complete project, not just a demonstration.

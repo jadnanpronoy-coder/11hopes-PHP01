@@ -1,0 +1,720 @@
+{
+  "project": "11HOPES Full Website Development Project",
+  "version": "5.0.0",
+  "generated": "2026-12-16",
+  "business_positioning": "Business Technology, ERP, Payments & Digital Solutions",
+  "homepage": "website/index.html",
+  "website_pages": [
+    "components/footer.html",
+    "components/header.html",
+    "components/navigation.html",
+    "index.html",
+    "pages/about.html",
+    "pages/brand.html",
+    "pages/contact.html",
+    "pages/portfolio.html",
+    "pages/privacy-policy.html",
+    "pages/products.html",
+    "pages/solutions.html",
+    "pages/terms-conditions.html",
+    "solutions/ai-data-business-intelligence.html",
+    "solutions/business-management-erp.html",
+    "solutions/creative-media-production.html",
+    "solutions/customer-experience-crm.html",
+    "solutions/digital-marketing-growth.html",
+    "solutions/ecommerce-logistics.html",
+    "solutions/fintech-payment-solutions.html",
+    "solutions/it-consulting-digital-transformation.html",
+    "solutions/marketing-automation-communication.html",
+    "solutions/software-product-development.html",
+    "solutions/web-app-development.html"
+  ],
+  "solution_page_count": 11,
+  "features": [
+    "Interactive moon zoom",
+    "16-language selector (third-party translation)",
+    "Developer/User login UI preview",
+    "Local-only profile image preview",
+    "Floating Facebook/Messenger/WhatsApp/Instagram/email contact dock",
+    "11-service U-shaped interactive service navigation",
+    "Expanded founder story and supplied portrait",
+    "Responsive motion with reduced-motion support"
+  ],
+  "production_boundaries": [
+    "No authentication backend",
+    "No persistent profile upload/storage",
+    "Translation depends on external Google service",
+    "No payment processing or backend APIs included"
+  ],
+  "validation": {
+    "html_files_parsed": 23,
+    "local_file_references_resolved": 782,
+    "local_fragments_resolved": 99,
+    "asset_files": 21,
+    "empty_assets": 0,
+    "exact_duplicate_asset_groups": 0,
+    "javascript_syntax": "passed"
+  },
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "size_bytes": 1498,
+      "sha256": "578434f5cdec6d8f63b9a24797eb9b532c7674437604f6b48aea4d0c051f3d70"
+    },
+    {
+      "path": "LICENSE",
+      "size_bytes": 300,
+      "sha256": "c1f8419a2e7fb2ed00a6288cc21c8940b6c6b637712ec041d9a760cd7d56ba6e"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 7543,
+      "sha256": "383eebf156bef0d6074ade8ee3de67caf2a34e82ebbed0a5af82beb07bd2f7da"
+    },
+    {
+      "path": "backend/README.md",
+      "size_bytes": 254,
+      "sha256": "75db18d171167835afa82b36f55a856ed9ab18c0e07a6b70d1aadd9f5a472578"
+    },
+    {
+      "path": "deployment/hosting-guide.md",
+      "size_bytes": 204,
+      "sha256": "810ef8a88b236c9868f2419c8994f98f4cdce7ca95ccf0940f113dd3fd12de3e"
+    },
+    {
+      "path": "documentation/ASSET-INVENTORY.md",
+      "size_bytes": 314,
+      "sha256": "e7243977c6360a799025c736d0e3920386f4695fff0f52c00f6035938b29a44b"
+    },
+    {
+      "path": "documentation/BRAND-GUIDELINES.md",
+      "size_bytes": 268,
+      "sha256": "3e299bdb7c52f373fab45c1d78bc331831d277e0e897a5b23904f385dedd43c5"
+    },
+    {
+      "path": "documentation/DEPLOYMENT-GUIDE.md",
+      "size_bytes": 892,
+      "sha256": "b2d3041bbdc0e5e75753d053888e2a76b11807d03a1f6a746162bba8962817e4"
+    },
+    {
+      "path": "documentation/DEVELOPMENT-GUIDE.md",
+      "size_bytes": 279,
+      "sha256": "4a77da7c30ba6cc35d908804044f548e28a0c95e644ecae6b0501f3ed6b2960d"
+    },
+    {
+      "path": "documentation/LOCAL-SETUP.md",
+      "size_bytes": 181,
+      "sha256": "577a95330bd920d3d0d86791a738b3e1a869da2a01f1b4f4434c747ad7a42a53"
+    },
+    {
+      "path": "documentation/PAGE-INVENTORY.md",
+      "size_bytes": 1391,
+      "sha256": "b00a083e39ee60c50bceb2d4dbaf137f44659a92182c8421aa79d0a8647b3ee6"
+    },
+    {
+      "path": "documentation/PROJECT-OVERVIEW.md",
+      "size_bytes": 227,
+      "sha256": "234d69bea66359d6c0174853b2700cfd4727d5f1fe7dd2b6ee942b2d4f15b0ac"
+    },
+    {
+      "path": "documentation/QA-TESTING-CHECKLIST.md",
+      "size_bytes": 345,
+      "sha256": "aa7b21269b4063c508e5102de626dbf0a6a486eaf016e09db1f27bc110753b9b"
+    },
+    {
+      "path": "documentation/V2-HOMEPAGE-DESIGN-UPDATE.md",
+      "size_bytes": 1699,
+      "sha256": "a189e9cd78384b38941facd38d5a4cd1a254b9fc32f0e84277ad0bf8ab74410a"
+    },
+    {
+      "path": "documentation/V3-ASSET-INVENTORY.md",
+      "size_bytes": 1450,
+      "sha256": "ad97e0141e8dd69d25efe7073d48fd3a68553279f10bcfe0d6ab76292f6dc499"
+    },
+    {
+      "path": "documentation/V3-COMPONENT-SYSTEM.md",
+      "size_bytes": 1342,
+      "sha256": "4805e07eb173397bd4041ca167b48713628c4dbbb356b0e262f258a1e145f56b"
+    },
+    {
+      "path": "documentation/V3-QA-REPORT.md",
+      "size_bytes": 1050,
+      "sha256": "e700a963ed0f3efef19510cd95df4c81e747212d684c7d361b5eca4e72c7e95e"
+    },
+    {
+      "path": "documentation/V3-RELEASE-NOTES.md",
+      "size_bytes": 1891,
+      "sha256": "9c423b7eecd643a7d9250ee53a083e544f5a512b5202631e9c1fcf4926daa915"
+    },
+    {
+      "path": "documentation/V4-HOMEPAGE-RESEARCH-NOTES.md",
+      "size_bytes": 2429,
+      "sha256": "5463199d259cb080ee1f50f6c6d9376d368729c5e149769f4a577fe4b8d01e9b"
+    },
+    {
+      "path": "documentation/V4-QA-REPORT.json",
+      "size_bytes": 4157,
+      "sha256": "3ebfd9c89a73e78b97d53b81d7ff1e52ba11cd9310ee2a904e01924f278ee4c6"
+    },
+    {
+      "path": "documentation/V4-RELEASE-NOTES.md",
+      "size_bytes": 2038,
+      "sha256": "d3ad61838d00c6fe13b85166a8b4471183fe6df0a6111bb3192997ac2513b096"
+    },
+    {
+      "path": "documentation/V5-QA-REPORT.md",
+      "size_bytes": 1775,
+      "sha256": "e8bbb81f12c72114b9b8a418520a68d65233f0f0dbb77b7ec59d2eedde048c49"
+    },
+    {
+      "path": "documentation/V5-RELEASE-NOTES.md",
+      "size_bytes": 2443,
+      "sha256": "5d0c7cde65356720338342c885044bf212673899220716e7aad9db2112f3876e"
+    },
+    {
+      "path": "documentation/WEBSITE-ARCHITECTURE.md",
+      "size_bytes": 290,
+      "sha256": "3e547864cfb315d63c303094ef876973831859f17906b1b6fd5e720675ae87bf"
+    },
+    {
+      "path": "scripts/build-project.sh",
+      "size_bytes": 521,
+      "sha256": "9f1beb377335c90451e873c37c7e256f8cc1230dbe976940ee06d33afc61ac20"
+    },
+    {
+      "path": "scripts/check-assets.py",
+      "size_bytes": 916,
+      "sha256": "775245a1d6985e98611b2c6d92e8c7afa9938a12aa964d6887c7ff0713e44ed0"
+    },
+    {
+      "path": "scripts/check-links.py",
+      "size_bytes": 2173,
+      "sha256": "1e2a2716c8a2ccc59940d612ea04e5dc8e5e43631dc6d9b993215b4ef382e662"
+    },
+    {
+      "path": "scripts/validate-html.py",
+      "size_bytes": 735,
+      "sha256": "afbf7048cc74b81ea22f7b6e7c62c324b359d68a5a9e486db09b9cef5c183f6f"
+    },
+    {
+      "path": "source-materials/original-html/11HOPES website.html",
+      "size_bytes": 246892,
+      "sha256": "9c3d6351dd136bf913d2b4df2b1671ac6e318b1a57513a52d36def047a3c7e26"
+    },
+    {
+      "path": "source-materials/original-html/11HOPES-website-original-user-upload.html",
+      "size_bytes": 246892,
+      "sha256": "9c3d6351dd136bf913d2b4df2b1671ac6e318b1a57513a52d36def047a3c7e26"
+    },
+    {
+      "path": "source-materials/original-html/11HOPES-website-original.html",
+      "size_bytes": 246892,
+      "sha256": "9c3d6351dd136bf913d2b4df2b1671ac6e318b1a57513a52d36def047a3c7e26"
+    },
+    {
+      "path": "source-materials/original-images/631036270_122119126341132937_7853251933949441858_n.webp",
+      "size_bytes": 13842,
+      "sha256": "ce814e2d9f17834335d94e7642821dc9ad6443573c4cca26071c64b9f1228a71"
+    },
+    {
+      "path": "source-materials/original-images/732769732_122136570183132937_5174129356747701800_n.webp",
+      "size_bytes": 96278,
+      "sha256": "d1cbf7d10b98c0ae32c50a0f94d1f5a2b496cca84cb99fc219cba9aca4357eb1"
+    },
+    {
+      "path": "source-materials/original-images/Create, Capture, Inspire.webp",
+      "size_bytes": 112826,
+      "sha256": "119f51833be78f391d02bb0053de590b0b874bd5f2f67e71166e9b55001458fe"
+    },
+    {
+      "path": "source-materials/original-images/founder-portrait-user-supplied-v5.webp",
+      "size_bytes": 113994,
+      "sha256": "d67c6b12889e5909bbe42737376a4ea511a2b5f107c13b1c30d801575fc4e9e7"
+    },
+    {
+      "path": "source-materials/original-images/my_picture_Jannatul_adnan_1_optimized_500_1_optimized.webp",
+      "size_bytes": 18634,
+      "sha256": "7ba8528286984562987957cf00de20f27c6d5310f75b583d8948f235d0211c33"
+    },
+    {
+      "path": "source-materials/original-logos/11HOPES-3D-black-on-white-4K.webp",
+      "size_bytes": 27732,
+      "sha256": "329b936240de4ebecca31015d5d4dc2a934e8e51f8a85b84a1bce253cbb319b3"
+    },
+    {
+      "path": "source-materials/original-logos/11HOPES-3D-chrome-on-black-4K.webp",
+      "size_bytes": 33758,
+      "sha256": "a9b1bc4f4c5ac62bf45b5ecc6dd975561edd237e0334523b0074306f11c989f9"
+    },
+    {
+      "path": "source-materials/original-logos/11HOPES_ Ideas Into Impact.webp",
+      "size_bytes": 83804,
+      "sha256": "2a9269439bd463e2529cb066b90360311bb45aa1362bd6c69f868193b7e91b5f"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/about.html",
+      "size_bytes": 342473,
+      "sha256": "bea7deed996955593b092cb2365e2b7f2d4fe2c8274982e40e4709e59d10dcc8"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/assets/brand/11HOPES-3D-black-on-white-4K.jpg",
+      "size_bytes": 87329,
+      "sha256": "76595cfb88543fdd21b3fc73891e7be7474cb5947e4ebdcdd422e9c84db84ecf"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/assets/brand/11HOPES-3D-black-on-white-4K.png",
+      "size_bytes": 519135,
+      "sha256": "e2d0262666642183e033451d2bf33849ad83020bb09e99b200b0b8915072101c"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/assets/brand/11HOPES-3D-chrome-on-black-4K.jpg",
+      "size_bytes": 94578,
+      "sha256": "9e777b84807afd9dd3eeaf5ba4efae78b11c4c683a639fe6cd183286983ea1a1"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/assets/brand/11HOPES-3D-chrome-on-black-4K.png",
+      "size_bytes": 587209,
+      "sha256": "95d05440e427079f6541bdfa940f98fa222a089dfe00d1116d85797309372719"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/assets/img/11hopes-logo-black-transparent.png",
+      "size_bytes": 166906,
+      "sha256": "73d09b03f7ad52ccdb5746c57be640d54320a75e5f7c7fd607ecf06b3ca29e81"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/assets/img/11hopes-logo-chrome-on-black.png",
+      "size_bytes": 184908,
+      "sha256": "11d0b3a31ceeaec6112ce1b568603c517cf50cf5260e4a4ef2f39cac820d0375"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/assets/img/11hopes-logo-chrome-transparent.png",
+      "size_bytes": 131168,
+      "sha256": "7bc6f08a3526dde3ba0a01b312a551d30c486f851412a0090b6b7418091fbb44"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/assets/img/11hopes-logo-chrome-transparent.webp",
+      "size_bytes": 48528,
+      "sha256": "3aa111dc994015a5a8531404320f6673901ef605faa592413e29043aa02bed17"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/assets/img/11hopes-logo-vector.svg",
+      "size_bytes": 32508,
+      "sha256": "c45e3acdd6b5fb44ec5058d8a79c3bd4ca485e101746c13ae529d622bb0cc683"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/assets/img/favicon.svg",
+      "size_bytes": 326,
+      "sha256": "07160094dd76917f51133a024221a5cee252c8657defb74b1f603024bf81ef60"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/assets/img/founder-adnan.webp",
+      "size_bytes": 122746,
+      "sha256": "09f4580f18a2be959d951244d69b3c5e966c497063ea796aba95cd7b2f01e763"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/assets/img/hero-poster.webp",
+      "size_bytes": 159142,
+      "sha256": "543bee0ca6dffd2bda190bd54c2bba5b1f0b697ee75edc86543d666f8f308231"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/assets/img/og-card.jpg",
+      "size_bytes": 38995,
+      "sha256": "b41ff2cfea57d7daf8fa7b2ada9c6a360cd913ba4321722085dd7b842c298391"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/brand.html",
+      "size_bytes": 1556899,
+      "sha256": "3852ab3429915cc628b510cbf607218464dabf43f17bbe32aa77e95f4464e64c"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/contact.html",
+      "size_bytes": 178558,
+      "sha256": "bc250961cbb9da5c0b614fc492d29e403357ccb02275800e56ce29b1eae18d7d"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/index.html",
+      "size_bytes": 1935106,
+      "sha256": "984b7d71f5473a2ff627c62b506754c87d7c622b19195136925e230ddf6e670f"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/portfolio.html",
+      "size_bytes": 175250,
+      "sha256": "44689e393ec075e968f3e8f98d5814e80e6451acee9ff1f52ed9a1582c3bc528"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/privacy.html",
+      "size_bytes": 175132,
+      "sha256": "6e1c8a84859873fd1d0bc361c3c18acfd663bed6785ff0f97d0a666a0b3a8194"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/products.html",
+      "size_bytes": 177163,
+      "sha256": "fc296bdc8714306843d541e97f2f8bf52d30135ce226314eb50e5221b879aba0"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/solutions/ai-data-business-intelligence.html",
+      "size_bytes": 184338,
+      "sha256": "441de684db950fdeac3fb11c6183f9dd99419f7d361f80b99607882ec85d73d6"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/solutions/business-management-erp.html",
+      "size_bytes": 184551,
+      "sha256": "2550eb188e2c209a70fa49cfec0ee0258e7ca48651722de026f1e5899ad7232d"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/solutions/creative-media-production.html",
+      "size_bytes": 183776,
+      "sha256": "c217059796b13d419519c89d781ff7622f31620cbf9261cbad5d61e14d75a896"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/solutions/customer-experience-crm.html",
+      "size_bytes": 184098,
+      "sha256": "c9836f81965e0a04989eb0c9664cd9abc9b3e37f1272d223a552adf17a7649d5"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/solutions/digital-marketing-growth.html",
+      "size_bytes": 183920,
+      "sha256": "a1412402cad7dbf6f531a24e964796900a536e2703486bb2e0235ba2f20e85d7"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/solutions/ecommerce-logistics.html",
+      "size_bytes": 184109,
+      "sha256": "a35cf705342fb3cc42631dad7645561382e4d51c54f7822337e1b8d642496a57"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/solutions/fintech-payment-solutions.html",
+      "size_bytes": 184448,
+      "sha256": "7c7609a4fb8996ce63b09cf9ac09c03223d90114c19479249ef54dd5c7e52265"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/solutions/it-consulting-digital-transformation.html",
+      "size_bytes": 183886,
+      "sha256": "323cd00f5d0527884a6cc56182e6dde8fcfdd1a02f797db67ff5cf397984690d"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/solutions/marketing-automation-communication.html",
+      "size_bytes": 184248,
+      "sha256": "0a897ac07a7919761f93bb2f1c181a1040e0d1e2afc0c8f946ede09aa581a760"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/solutions/software-product-development.html",
+      "size_bytes": 183872,
+      "sha256": "2121d9b6f45506758863acf47b07e4288778f526e2b45f35d2ce9f22e6767b9d"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/solutions/web-app-development.html",
+      "size_bytes": 183824,
+      "sha256": "a1698e347b3bb200c6075f666425a292c9e5c32f6e22bb96aad84ad60a4504ac"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/solutions.html",
+      "size_bytes": 190379,
+      "sha256": "8ae1560d5243ab85011a2badae0bdeb43a7ba9b349b484a90162a7bd576ef5c6"
+    },
+    {
+      "path": "source-materials/reference-files/extracted-original-package/terms.html",
+      "size_bytes": 175217,
+      "sha256": "590c0514ba0b244095ca06f1a970359ce246496fb1e71781d31d3c2a7203a3cb"
+    },
+    {
+      "path": "source-materials/reference-files/original-website-package.zip",
+      "size_bytes": 9109359,
+      "sha256": "b42f90cebed669310d9a7fffc8a0b4d7e6a8d7102f2716589cc8a9c5a434acb0"
+    },
+    {
+      "path": "website/assets/images/backgrounds/11HOPES_ Ideas Into Impact.webp",
+      "size_bytes": 83804,
+      "sha256": "2a9269439bd463e2529cb066b90360311bb45aa1362bd6c69f868193b7e91b5f"
+    },
+    {
+      "path": "website/assets/images/backgrounds/Create, Capture, Inspire.webp",
+      "size_bytes": 112826,
+      "sha256": "119f51833be78f391d02bb0053de590b0b874bd5f2f67e71166e9b55001458fe"
+    },
+    {
+      "path": "website/assets/images/backgrounds/hero-poster.webp",
+      "size_bytes": 159142,
+      "sha256": "543bee0ca6dffd2bda190bd54c2bba5b1f0b697ee75edc86543d666f8f308231"
+    },
+    {
+      "path": "website/assets/images/backgrounds/og-card.jpg",
+      "size_bytes": 38995,
+      "sha256": "b41ff2cfea57d7daf8fa7b2ada9c6a360cd913ba4321722085dd7b842c298391"
+    },
+    {
+      "path": "website/assets/images/brand/11HOPES-3D-black-on-white-4K.jpg",
+      "size_bytes": 87329,
+      "sha256": "76595cfb88543fdd21b3fc73891e7be7474cb5947e4ebdcdd422e9c84db84ecf"
+    },
+    {
+      "path": "website/assets/images/brand/11HOPES-3D-black-on-white-4K.png",
+      "size_bytes": 519135,
+      "sha256": "e2d0262666642183e033451d2bf33849ad83020bb09e99b200b0b8915072101c"
+    },
+    {
+      "path": "website/assets/images/brand/11HOPES-3D-black-on-white-4K.webp",
+      "size_bytes": 27732,
+      "sha256": "329b936240de4ebecca31015d5d4dc2a934e8e51f8a85b84a1bce253cbb319b3"
+    },
+    {
+      "path": "website/assets/images/brand/11HOPES-3D-chrome-on-black-4K.jpg",
+      "size_bytes": 94578,
+      "sha256": "9e777b84807afd9dd3eeaf5ba4efae78b11c4c683a639fe6cd183286983ea1a1"
+    },
+    {
+      "path": "website/assets/images/brand/11HOPES-3D-chrome-on-black-4K.png",
+      "size_bytes": 587209,
+      "sha256": "95d05440e427079f6541bdfa940f98fa222a089dfe00d1116d85797309372719"
+    },
+    {
+      "path": "website/assets/images/brand/11HOPES-3D-chrome-on-black-4K.webp",
+      "size_bytes": 33758,
+      "sha256": "a9b1bc4f4c5ac62bf45b5ecc6dd975561edd237e0334523b0074306f11c989f9"
+    },
+    {
+      "path": "website/assets/images/brand/11hopes-logo-black-transparent.png",
+      "size_bytes": 166906,
+      "sha256": "73d09b03f7ad52ccdb5746c57be640d54320a75e5f7c7fd607ecf06b3ca29e81"
+    },
+    {
+      "path": "website/assets/images/brand/11hopes-logo-chrome-on-black.png",
+      "size_bytes": 184908,
+      "sha256": "11d0b3a31ceeaec6112ce1b568603c517cf50cf5260e4a4ef2f39cac820d0375"
+    },
+    {
+      "path": "website/assets/images/brand/11hopes-logo-chrome-transparent.png",
+      "size_bytes": 131168,
+      "sha256": "7bc6f08a3526dde3ba0a01b312a551d30c486f851412a0090b6b7418091fbb44"
+    },
+    {
+      "path": "website/assets/images/brand/11hopes-logo-chrome-transparent.webp",
+      "size_bytes": 48528,
+      "sha256": "3aa111dc994015a5a8531404320f6673901ef605faa592413e29043aa02bed17"
+    },
+    {
+      "path": "website/assets/images/brand/11hopes-logo-vector.svg",
+      "size_bytes": 32508,
+      "sha256": "c45e3acdd6b5fb44ec5058d8a79c3bd4ca485e101746c13ae529d622bb0cc683"
+    },
+    {
+      "path": "website/assets/images/brand/favicon.svg",
+      "size_bytes": 326,
+      "sha256": "07160094dd76917f51133a024221a5cee252c8657defb74b1f603024bf81ef60"
+    },
+    {
+      "path": "website/assets/images/founder/631036270_122119126341132937_7853251933949441858_n.webp",
+      "size_bytes": 13842,
+      "sha256": "ce814e2d9f17834335d94e7642821dc9ad6443573c4cca26071c64b9f1228a71"
+    },
+    {
+      "path": "website/assets/images/founder/732769732_122136570183132937_5174129356747701800_n.webp",
+      "size_bytes": 96278,
+      "sha256": "d1cbf7d10b98c0ae32c50a0f94d1f5a2b496cca84cb99fc219cba9aca4357eb1"
+    },
+    {
+      "path": "website/assets/images/founder/founder-adnan.webp",
+      "size_bytes": 122746,
+      "sha256": "09f4580f18a2be959d951244d69b3c5e966c497063ea796aba95cd7b2f01e763"
+    },
+    {
+      "path": "website/assets/images/founder/jannatul-adnan-pronoy-founder-portrait-v5.webp",
+      "size_bytes": 113994,
+      "sha256": "d67c6b12889e5909bbe42737376a4ea511a2b5f107c13b1c30d801575fc4e9e7"
+    },
+    {
+      "path": "website/assets/images/founder/my_picture_Jannatul_adnan_1_optimized_500_1_optimized.webp",
+      "size_bytes": 18634,
+      "sha256": "7ba8528286984562987957cf00de20f27c6d5310f75b583d8948f235d0211c33"
+    },
+    {
+      "path": "website/components/footer.html",
+      "size_bytes": 88,
+      "sha256": "56715f0e3f0333b1848e56e806addf26e74ed8cdd2f37df0447f82f822788509"
+    },
+    {
+      "path": "website/components/header.html",
+      "size_bytes": 92,
+      "sha256": "f3722804decae81f5900c6e666593a18610ab8bdda385e9aab74c4b8f0bd4574"
+    },
+    {
+      "path": "website/components/navigation.html",
+      "size_bytes": 186,
+      "sha256": "71da9f557eb86e119de37049f41d2a1a13f2a6959746861af303852671288f1a"
+    },
+    {
+      "path": "website/css/animations.css",
+      "size_bytes": 237,
+      "sha256": "d35f76180fbc5f34cda34baae9c201ab0a5959c264879ec4d6686968e43dedc9"
+    },
+    {
+      "path": "website/css/components.css",
+      "size_bytes": 66,
+      "sha256": "5862951593be58b5a745f81caa6faed63d38daec92c6f6dde7919f17aa8c5ce4"
+    },
+    {
+      "path": "website/css/main.css",
+      "size_bytes": 162,
+      "sha256": "e0958acd6f4f82510b8904ed69949bb4156936957df7bfd638df3a6c744b593c"
+    },
+    {
+      "path": "website/css/responsive.css",
+      "size_bytes": 154,
+      "sha256": "f0cfae96b114bceb141b978c0b3d8b50e26bb2a5dec85845b8b72826e889fe5e"
+    },
+    {
+      "path": "website/css/v3-design-system.css",
+      "size_bytes": 7494,
+      "sha256": "853a83695df77f4e6aabd7b7a9cfe9e9fb96bb56139920d115aedff5a0af069d"
+    },
+    {
+      "path": "website/css/v4-home-experience.css",
+      "size_bytes": 31496,
+      "sha256": "092b08325992ac5be04ef85be1fd6b2a947060c814f8ee1d3932a468feddbda7"
+    },
+    {
+      "path": "website/css/v5-interactive-experience.css",
+      "size_bytes": 10458,
+      "sha256": "862e6b9cae909b26a994dc2b2cb60f1c07d9f29758f66bdd1cc7e8153519289a"
+    },
+    {
+      "path": "website/index.html",
+      "size_bytes": 45775,
+      "sha256": "bc75a83d522f2e7ce7ee5c4f3d71e929f23ce8978d587d060c8b00aff41b0828"
+    },
+    {
+      "path": "website/js/forms.js",
+      "size_bytes": 93,
+      "sha256": "d2d2cdf6cd25910ceb516b558f40ef4fc4b84ae78c367e747ec6e2dd07f6921d"
+    },
+    {
+      "path": "website/js/interactions.js",
+      "size_bytes": 89,
+      "sha256": "51205ba61273891eb164675a7e97e0cb9f071b780d988a6faf2b3cd1b10c54d5"
+    },
+    {
+      "path": "website/js/main.js",
+      "size_bytes": 145,
+      "sha256": "66a2ee37c8140dd1b76263801406be853162e28132356e8767410b06cd5958ae"
+    },
+    {
+      "path": "website/js/navigation.js",
+      "size_bytes": 93,
+      "sha256": "01059452dcb056075c9b674f6a6191f94cbacf3f8ff09737d98d3183efcb315e"
+    },
+    {
+      "path": "website/js/v3-interactions.js",
+      "size_bytes": 3366,
+      "sha256": "758c203cf2952aea8ef56da2a2ffc9eea31c65341c1c62a136b38a3bf625935f"
+    },
+    {
+      "path": "website/js/v4-home-experience.js",
+      "size_bytes": 11642,
+      "sha256": "56c456b329ab46d3667345b2a5a2a97425f0583f2c9e55174b1b17569042a8b7"
+    },
+    {
+      "path": "website/js/v4-services.json",
+      "size_bytes": 9078,
+      "sha256": "5c5e4834d0895a30f143f03ef4277de9531ce57a8d42d36023d341e558cc9512"
+    },
+    {
+      "path": "website/js/v5-interactive-experience.js",
+      "size_bytes": 5518,
+      "sha256": "ad4f72222c4f0f1b854c94f68b930ee6fb3f03584dda843617c5871c093aa3b7"
+    },
+    {
+      "path": "website/pages/about.html",
+      "size_bytes": 343383,
+      "sha256": "cf592e16f0aa9abc17ccc1e8437bd7b03cacc3c2ab445bf487438f8fc75f4523"
+    },
+    {
+      "path": "website/pages/brand.html",
+      "size_bytes": 1557865,
+      "sha256": "3fcbe12e6de420b4bdc751e932c2f8049cfd32e27953d724483090cd407b7f82"
+    },
+    {
+      "path": "website/pages/contact.html",
+      "size_bytes": 179475,
+      "sha256": "08f4d6aad4db6c9fe37b0c010663499e95106492682b5c070cd662f8a0d742a6"
+    },
+    {
+      "path": "website/pages/portfolio.html",
+      "size_bytes": 176160,
+      "sha256": "028f65dd1966b1c166915f69f32527ce4db7146df8ba484541c395eb16123f70"
+    },
+    {
+      "path": "website/pages/privacy-policy.html",
+      "size_bytes": 176042,
+      "sha256": "0bf69c7036bd25b5560166866d2eb3777a271193b0ac46408b5cf5cfa3a9a63b"
+    },
+    {
+      "path": "website/pages/products.html",
+      "size_bytes": 178076,
+      "sha256": "973f5cbfbe08f57b2ff32046a6343b69e33bb55952a575a68a89f77a523fab7b"
+    },
+    {
+      "path": "website/pages/solutions.html",
+      "size_bytes": 191322,
+      "sha256": "5a1940e9b58030a2995b5f15810eb430525adefdc8fad5c6098c317931980ade"
+    },
+    {
+      "path": "website/pages/terms-conditions.html",
+      "size_bytes": 176127,
+      "sha256": "f29ffaed437a8e905ededa9a80d44d9900430edd738e53c0fe80fd7eb38b40ed"
+    },
+    {
+      "path": "website/solutions/ai-data-business-intelligence.html",
+      "size_bytes": 185165,
+      "sha256": "19b6fd32aa1148e45159ce6103bf1d8e85688a790c82120e88345eadc7a13ef6"
+    },
+    {
+      "path": "website/solutions/business-management-erp.html",
+      "size_bytes": 185378,
+      "sha256": "3871aebba4cd49583601eb45ecf104b0ac9819bc79b7b527ef21c931f77ae890"
+    },
+    {
+      "path": "website/solutions/creative-media-production.html",
+      "size_bytes": 184603,
+      "sha256": "5d09d0c84895e9b967b5ce0a6d5d558d935ca13d736584cf688e138981bdd536"
+    },
+    {
+      "path": "website/solutions/customer-experience-crm.html",
+      "size_bytes": 184925,
+      "sha256": "899e27919391546079b9dda80bfcbf92565b31d58d64e06a8ae2d0b1e5f12f62"
+    },
+    {
+      "path": "website/solutions/digital-marketing-growth.html",
+      "size_bytes": 184747,
+      "sha256": "92d901a2efc9e54ee7c0650ae4fbb34244abf49b9552bb39ca5a7a1ec735ed9d"
+    },
+    {
+      "path": "website/solutions/ecommerce-logistics.html",
+      "size_bytes": 184936,
+      "sha256": "6e86deee05d7b5fdd561aee804fcc03f6bf2ff2732c4507b90c34476dd7bbc64"
+    },
+    {
+      "path": "website/solutions/fintech-payment-solutions.html",
+      "size_bytes": 185275,
+      "sha256": "5da05a3984215d93300183a891f5caf5beada3c1f42210620157af84d6e2c492"
+    },
+    {
+      "path": "website/solutions/it-consulting-digital-transformation.html",
+      "size_bytes": 184713,
+      "sha256": "1151cd8cc7393dce22bb27064ad1486b4657e69e0f8fb3a481490bc6bd89e3d1"
+    },
+    {
+      "path": "website/solutions/marketing-automation-communication.html",
+      "size_bytes": 185075,
+      "sha256": "0bef4d37377575432acd0120110152d74aef6f1999789ca1b3818dc5cd32d2d2"
+    },
+    {
+      "path": "website/solutions/software-product-development.html",
+      "size_bytes": 184699,
+      "sha256": "21854f6e140779a1158e10bdeb103fa2890a38ae838ee839e6067de8e53f2506"
+    },
+    {
+      "path": "website/solutions/web-app-development.html",
+      "size_bytes": 184651,
+      "sha256": "1e89122e0a2b4a25b4b8e406c0bf066f6f10a9b1aab84e3fee76e3552c46d256"
+    }
+  ]
+}

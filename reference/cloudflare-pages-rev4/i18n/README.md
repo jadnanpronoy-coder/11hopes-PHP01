@@ -1,0 +1,2 @@
+# 11HOPES language modules
+Exactly 10 locales are defined: en, bn, ar, hi, zh-CN, de, es, ur, ja, pt-PT. Bengali and English contain the initial native UI dictionary. The other eight locale modules are registered with correct locale identifiers and RTL metadata where needed; their full content translations must be completed before claiming full multilingual content coverage. No Google Translate widget is used.
